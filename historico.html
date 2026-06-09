@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedSUS | Histórico de Consultas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">💚</span>
+        <span>MedSUS</span>
+      </a>
+      <nav class="main-nav">
+        <a class="active" href="historico.html">Histórico</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="chat.html">Chat</a>
+        <a href="agendar.html" class="button-link">Agendar Consulta</a>
+      </nav>
+      <a class="profile-link" href="login.html">Entrar</a>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="centered-section">
+      <p class="eyebrow">Histórico de Consultas</p>
+      <h1>Acompanhe seus agendamentos passados e futuros</h1>
+    </section>
+
+    <section class="filters-card">
+      <div class="filter-field">
+        <label>Buscar</label>
+        <select><option>Selecione um profissional</option></select>
+      </div>
+      <div class="filter-field">
+        <label>Status</label>
+        <select><option>Todos os status</option></select>
+      </div>
+      <div class="filter-field">
+        <label>Mês/Ano</label>
+        <select><option>Todos os status</option></select>
+      </div>
+      <button class="button primary small">Limpar Filtros</button>
+    </section>
+
+    <section class="history-list">
+      <article class="history-card">
+        <div class="history-header">
+          <h2>Cardiologia</h2>
+          <span class="badge done">Realizada</span>
+        </div>
+        <p class="history-meta">Dr. João Silva • 14 de março de 2023 • Hospital Geral - Caxias/MA</p>
+        <p class="history-note">Observações: Exame de rotina</p>
+        <button class="button outline small">Ver Relatório</button>
+      </article>
+
+      <article class="history-card">
+        <div class="history-header">
+          <h2>Dermatologia</h2>
+          <span class="badge scheduled">Agendada</span>
+        </div>
+        <p class="history-meta">Dra. Alice Silva • 20 de julho de 2025 • Hospital da Pele - Caxias/MA</p>
+        <div class="history-actions">
+          <button class="button outline small">Ver Detalhes</button>
+          <button class="button danger small">Cancelar Consulta</button>
+        </div>
+      </article>
+
+      <article class="history-card">
+        <div class="history-header">
+          <h2>Ginecologia</h2>
+          <span class="badge canceled">Cancelada</span>
+        </div>
+        <p class="history-meta">Dra. Alice Silva • 14 de março de 2023 • Hospital da Mulher - Caxias/MA</p>
+        <button class="button outline small">Reagendar</button>
+      </article>
+    </section>
+
+    <section class="stats-row">
+      <div class="stat-card"><strong>1</strong><span>Consulta Realizada</span></div>
+      <div class="stat-card"><strong>1</strong><span>Consulta Agendada</span></div>
+      <div class="stat-card"><strong class="danger">1</strong><span>Consulta Cancelada</span></div>
+      <div class="stat-card"><strong>3</strong><span>Total de Consultas</span></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">
+      <span class="brand-icon">💚</span>
+      <div>
+        <strong>MedSUS</strong>
+        <p>Conectando você aos melhores profissionais de saúde de forma simples e segura.</p>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p>Contato</p>
+      <p>📞 (98) 4000-1234</p>
+      <p>✉️ contato@medsus.com</p>
+      <p>📍 Caxias - MA</p>
+    </div>
+  </footer>
+</body>
+</html>

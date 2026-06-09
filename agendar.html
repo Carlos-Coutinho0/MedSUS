@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedSUS | Agendar Consulta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">💚</span>
+        <span>MedSUS</span>
+      </a>
+      <nav class="main-nav">
+        <a href="historico.html">Histórico</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="chat.html">Chat</a>
+        <a class="active" href="agendar.html">Agendar Consulta</a>
+      </nav>
+      <a class="profile-link" href="login.html">Entrar</a>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="grid-2 schedule-page">
+      <div class="schedule-form-card">
+        <h1>Agendar Consulta</h1>
+        <p>Preencha os campos abaixo e agende seu atendimento</p>
+        <form>
+          <label>
+            <span>Médico</span>
+            <select>
+              <option>Selecione um profissional</option>
+              <option>Dr. João Silva — Cardiologia</option>
+              <option>Dra. Alice Silva — Dermatologia</option>
+              <option>Dr. André Costa — Neurologia</option>
+            </select>
+          </label>
+          <label>
+            <span>Médico</span>
+            <select>
+              <option>Selecione um profissional</option>
+              <option>Dra. Maria Souza — Pediatria</option>
+            </select>
+          </label>
+          <label>
+            <span>Médico</span>
+            <select>
+              <option>Selecione um profissional</option>
+              <option>Dr. Paulo Mendes — Ortopedia</option>
+            </select>
+          </label>
+          <label>
+            <span>Médico</span>
+            <select>
+              <option>Selecione um profissional</option>
+              <option>Dra. Fernanda Costa — Oftalmologia</option>
+            </select>
+          </label>
+          <div class="time-grid">
+            <div>
+              <p class="section-label">Horários</p>
+              <div class="pill-row">
+                <span class="pill selected">09:00</span>
+                <span class="pill">10:00</span>
+                <span class="pill">11:00</span>
+                <span class="pill">12:00</span>
+              </div>
+              <div class="pill-row">
+                <span class="pill">13:00</span>
+                <span class="pill">14:00</span>
+                <span class="pill">15:00</span>
+                <span class="pill">16:00</span>
+              </div>
+              <div class="pill-row">
+                <span class="pill">17:00</span>
+                <span class="pill">18:00</span>
+                <span class="pill">19:00</span>
+                <span class="pill">20:00</span>
+              </div>
+              <div class="pill-row">
+                <span class="pill">21:00</span>
+              </div>
+            </div>
+          </div>
+          <label>
+            <span>Observações</span>
+            <textarea placeholder="Descreva sintomas ou informações relevantes..."></textarea>
+          </label>
+          <button class="button primary full">Confirmar Agendamento</button>
+        </form>
+      </div>
+
+      <aside class="schedule-aside">
+        <div class="summary-card">
+          <h2>Resumo do Agendamento</h2>
+          <p><strong>Cliente:</strong> Nome do Usuário</p>
+          <div class="summary-row"><span>Especialidade</span><strong>Médico</strong></div>
+          <p>Não Selecionado</p>
+          <div class="summary-row"><span>Unidade</span><strong>Não Selecionada</strong></div>
+          <div class="summary-row"><span>Horário do Agendamento</span><strong>00:00</strong></div>
+        </div>
+        <div class="info-card blue-card">
+          <h3>Agendamento Rápido</h3>
+          <p>Precisa de atendimento com urgência? Fale agora com nossa equipe pelo chat e agilize seu agendamento em poucos minutos.</p>
+          <a class="button primary full" href="chat.html">Ir para o chat</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">
+      <span class="brand-icon">💚</span>
+      <div>
+        <strong>MedSUS</strong>
+        <p>Conectando você aos melhores profissionais de saúde de forma simples e segura.</p>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p>Contato</p>
+      <p>📞 (98) 4000-1234</p>
+      <p>✉️ contato@medsus.com</p>
+      <p>📍 Caxias - MA</p>
+    </div>
+  </footer>
+</body>
+</html>

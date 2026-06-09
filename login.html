@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedSUS | Entrar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">💚</span>
+        <span>MedSUS</span>
+      </a>
+      <a class="button small" href="index.html">Voltar</a>
+    </div>
+  </header>
+
+  <main class="auth-screen container">
+    <section class="auth-grid">
+      <div class="auth-form-card">
+        <div class="auth-header">
+          <span class="brand-icon large">💚</span>
+          <h1>Bem-vindo de volta</h1>
+          <p>Entre para acompanhar seus atendimentos médicos.</p>
+        </div>
+        <form class="auth-form" id="loginForm">
+          <label>
+            <span>Email</span>
+            <input id="loginEmail" type="email" placeholder="Digite seu email" value="usuario@medsus.com" />
+          </label>
+          <label>
+            <span>Senha</span>
+            <input id="loginPassword" type="password" placeholder="Digite sua senha" value="senha123" />
+          </label>
+          <div class="form-row">
+            <label class="checkbox-label">
+              <input type="checkbox" checked />
+              <span>Lembrar</span>
+            </label>
+            <a class="text-link" href="#">Esqueceu sua senha?</a>
+          </div>
+          <div class="credentials-note">
+            Use: <strong>usuario@medsus.com</strong> / <strong>senha123</strong>
+          </div>
+          <button class="button primary full" type="submit">Entrar</button>
+          <p class="error-message" id="loginError">Email ou senha incorretos.</p>
+        </form>
+        <p class="small-text">Ainda não tem conta? <a href="cadastro.html">Cadastre-se!</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">
+      <span class="brand-icon">💚</span>
+      <div>
+        <strong>MedSUS</strong>
+        <p>Conectando você aos melhores profissionais de saúde de forma simples e segura.</p>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p>Contato</p>
+      <p>📞 (98) 4000-1234</p>
+      <p>✉️ contato@medsus.com</p>
+      <p>📍 Caxias - MA</p>
+    </div>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>

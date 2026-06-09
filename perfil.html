@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedSUS | Meu Perfil</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">💚</span>
+        <span>MedSUS</span>
+      </a>
+      <nav class="main-nav">
+        <a href="historico.html">Histórico</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="chat.html">Chat</a>
+        <a href="agendar.html" class="button-link">Agendar Consulta</a>
+      </nav>
+      <a class="profile-link" href="login.html">Entrar</a>
+    </div>
+  </header>
+
+  <main class="container page-content profile-page">
+    <section class="centered-section">
+      <p class="eyebrow">Meu Perfil</p>
+      <h1>Gerencie suas informações pessoais e preferências</h1>
+    </section>
+
+    <section class="tabs-card">
+      <div class="tabs">
+        <button class="tab-button active" data-tab="personal">Dados Pessoais</button>
+        <button class="tab-button" data-tab="medical">Histórico Médico</button>
+        <button class="tab-button" data-tab="preferences">Preferências</button>
+      </div>
+
+      <div class="tab-panel" id="personal">
+        <h2>Dados Pessoais</h2>
+        <form class="profile-form">
+          <label><span>Nome Completo</span><input type="text" value="Carlos Silva Pereira" /></label>
+          <label><span>Email</span><input type="email" value="carlos.silva@medsus.com" /></label>
+          <label><span>Telefone</span><input type="text" value="(98) 9999-9999" /></label>
+          <label><span>CPF</span><input type="text" value="123.456.789-00" /></label>
+          <label><span>Data de Nascimento</span><input type="text" value="00/00/0000" /></label>
+          <label><span>CEP</span><input type="text" value="00000-000" /></label>
+          <label><span>Endereço</span><input type="text" value="Rua Tal, Quadra Tal" /></label>
+          <label><span>Cidade</span><input type="text" value="Caxias" /></label>
+          <label><span>Estado</span><input type="text" value="Maranhão" /></label>
+          <button class="button primary full">Editar Informações Pessoais</button>
+        </form>
+      </div>
+
+      <div class="tab-panel hidden" id="medical">
+        <h2>Histórico Médico</h2>
+        <form class="profile-form">
+          <label><span>Tipo Sanguíneo</span><select><option>O+</option><option>A+</option><option>B+</option></select></label>
+          <label><span>Contato de emergência</span><input type="text" value="Maria Oliveira - (98) 9999-8888" /></label>
+          <label><span>Alergias</span><input type="text" value="Penicilina" /></label>
+          <label><span>Medicamentos em uso</span><input type="text" value="Nenhum" /></label>
+          <label><span>Condições Crônicas</span><input type="text" value="Nenhuma" /></label>
+          <label><span>Observações Médicas</span><input type="text" value="Sem observações" /></label>
+          <button class="button primary full">Editar Informações Médicas</button>
+        </form>
+      </div>
+
+      <div class="tab-panel hidden" id="preferences">
+        <h2>Preferências de Atendimento</h2>
+        <form class="profile-form">
+          <label><span>Unidade Preferida</span><select><option>UBS - Centro</option><option>UBS - São Francisco</option></select></label>
+          <label><span>Horário Preferido</span><select><option>Manhã (09:00)</option><option>Tarde (14:00)</option></select></label>
+          <label><span>Lembrete de Consultas</span><select><option>24 horas antes</option><option>1 hora antes</option></select></label>
+          <div class="checkbox-group">
+            <label class="checkbox-label"><input type="checkbox" checked /><span>Notificações por e-mail</span></label>
+            <label class="checkbox-label"><input type="checkbox" /><span>Notificações por WhatsApp</span></label>
+          </div>
+          <label><span>Observações de preferências</span><input type="text" value="Sem observações" /></label>
+          <button class="button primary full">Editar Preferências</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">
+      <span class="brand-icon">💚</span>
+      <div>
+        <strong>MedSUS</strong>
+        <p>Conectando você aos melhores profissionais de saúde de forma simples e segura.</p>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p>Contato</p>
+      <p>📞 (98) 4000-1234</p>
+      <p>✉️ contato@medsus.com</p>
+      <p>📍 Caxias - MA</p>
+    </div>
+  </footer>
+</body>
+</html>
